@@ -1,0 +1,2 @@
+# DeepAI Code Snippet
+A [project](https://livecodes.io/?x=https://github.com/manczykjan-cpu/clickme-org/tree/gh-pages/src) created by [manczykjan-cpu](https://github.com/manczykjan-cpu) on [LiveCodes](https://livecodes.io).
